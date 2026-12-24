@@ -1,0 +1,60 @@
+374
+APPENDICES
+[417 B
+I may say here that this branch of mathematics has a more direct tendency
+towards quickening the power of mentally picturing bodies and lines in space
+than any other part of mathematics that can be called elementary. I mention
+this here because it may have some bearing upon the experience now to be
+related.
+"Outside of this study of descriptive geometry, my mathematical work was
+entirely algebraic and analytic.
+I soon began
+to try my hand at certain
+problems. Somewhere in the spring, I think it was, of 1870, I attacked this
+problem : Given an ellipse, to find the locus of the foot of the perpendicular
+let fall from either focus upon a tangent to this ellipse at any point.
+endeavoured to solve this analytically, starting from the well-known equations
+of the tangent to an ellipse, and of a perpendicular to a given line from a given
+point. No thought of attempting a geometrical solution ever entered my head.
+After battling with these equations for a considerable time—it was over a week
+and may have been two weeks—I came to the natural conclusion that I was
+bogged, and that all my efforts, if continued, would only sink me deeper in the
+bog ; the proper thing to do was to call a halt, dismissing the problem as far
+as possible from my thoughts, and after some time, when my mind had got
+completely free from it, to return to it afresh, when, I had no doubt, a few
+minutes would put me in possession of the solution. This I did absolutely and
+with success.
+After about a week, I woke one morning and found myself in
+possession of the desired solution under circumstances to me strange and
+interesting, so much so that the impression of them has never died away, or
+even, so far as 1 can say, become dim or altered in any way. First: the
+solution was entirely geometrical, whereas I had been labouring for it
+analytically without ever drawing or attempting to draw a single figure.
+Second: it presented itself by means of a figure objectively pictured at a
+considerable distance from me on the opposite wall. Now, although I have
+been able, and have been so for years, to picture to myself a geometrical
+figure—even moderately complicated—and use it for solution of a geometrical
+problem without external lines being drawn, such figures have sensationally
+for me a distinct location in myself, viz., in the eye itself ; they are never,
+far as I know, externally presented. This, however, was distinctly external.
+The room that I occupied had once been a recitation room.
+It was a long
+room, running east and west, with two windows on the south side, one in the
+south-east corner.
+The north wall had once been partially occupied by a long
+blackboard, set in the wall and surrounded by a moulding. The blackboard
+surface was simply a blackened—possibly slated—portion of the wall itself.
+This had been painted over, but the black showed through the white paint and
+the moulding was still there ; so that, apart from the tradition, with which I
+was familiar, the fact of a blackboard having been there was perfectly clear
+and evident.
+My bed was so placed between the windows on the south and
+the north wall, that on opening my eyes in the morning the first thing I would
+be likely to see was the blackboard surface. On opening my eyes on the
+morning in question, I saw projected upon this blackboard surface a complete
+figure, containing not only the lines given by the problem, but also a number
+of auxiliary lines, and just such lines as without further thought solved the
+problem at once. Both foci were joined with the point of contact of the
+tangent: the perpendicular was prolonged beyond its point of intersection
+with the tangent till it met the line from the other focus through the point of
+contact with the ellipse; a line was drawn from the centre of the ellipse to the

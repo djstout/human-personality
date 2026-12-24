@@ -1,0 +1,30 @@
+9 Lucidite (p. -31 pdf 16 glossary) printed without accent
+TABLE pdf127 p.80 Arithmetical Prodigies (13 rows, 4 cols) - type by hand
+TODO text.py: '--' -> '——' (2-em dash: L——, Dr. ——.)
+83 pdf252 p.205: ‘suggestive” printed with single opening quote -> corrected to “ (list)
+TABLE pdf373 p.326: diagram of Léonie/Léontine/Léonore (latent, knowledge, emergence) - type by hand
+160 pdf397 p.350 note: S.P.R,. printed -> S.P.R., corrected (list)
+CHECK pdf424 p.377: inscription lines (Line 1. Dingir N...) layout
+185 pdf435 p.388: 'to S W. two' printed without stop -> S.W. corrected (list)
+281 pdf534 p.487: 'd'an goisseque' printed -> d'angoisse que (list)
+287 pdf534 p.497: 'en lever' printed spaced -> enlever (list)
+TABLE pdf597 p.550: card-guessing table (Guess completely Right / Digits Reversed / First Digit only Right / Second Digit only Right) - type by hand
+338 pdf607 p.560: 'A.M to' printed -> A.M. to (list)
+FIGURES pdf ~650-662 (pp.603-615): drawing-transference figures (ORIGINALS / REPRODUCTION) - need images
+407,409,410 pdf688-689 pp.641-642: 'he' printed for 'the' (t dropped) x3 -> the (list)
+408 pdf689 p.642: 'xii pp.' -> xii. pp. (list)
+442 pdf731 p.684: 'to to him' -> to him (list)
+444 pdf733 p.686: 'which-/died' line-end hyphen -> which died (list)
+533 pdf1092 p.71: 'produce   To claim' stop missing -> produce. To (list)
+NOTE: M^lle printed with superscript (pp.134-141 vol II) - decided as Mlle; consider <sup>lle</sup>
+CHECK pdf1248 p.227: left edge clipped in main scan (for/alone/I regard from witnesses) - verify the whole page's line starts
+694 pdf1399 p.378: 'four mouths' -> months (list)
+696 pdf1405 p.384: 'a suggesting' -> as suggesting (list)
+713 pdf1426 p.405: 'Less that two' -> than (list)
+718 pdf1430 p.409: 'to spent long' -> spend (list)
+829 pdf1567 p.546: 'supplemetnary' -> supplementary (list)
+CHECK pdf1546 p.525: left edge clipped ('ndeed')
+CHECK pdf1616 p.595: left edge clipped? ('II.)' vs witnesses III.) - decided III
+FIGURE pdf1619 p.598: elevation of double roof diagram
+870 pdf1639 p.618: 'sister s' apostrophe missing -> sister's (list)
+CHECK pdf1646 p.625: left edge clipped
