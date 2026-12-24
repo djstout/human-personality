@@ -350,7 +350,9 @@ def bare(w):
 def accents(t, others):
     """A word Vision gave an accent (Ścientifique, Cósinical) that no other reading has: the others' word."""
     seen = set(re.findall(r"[\w’']+", " ".join(others)))
-    plain = {bare(w): w for w in seen}
+    plain = {}
+    for w in sorted(seen, key=lambda w: (w.lower() not in VOCAB, w.isascii(), w)):
+        plain.setdefault(bare(w), w)              # the book's own spelling first, then accented, then in order
 
     def one(m):
         w = m.group(0)

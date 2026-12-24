@@ -2873,7 +2873,7 @@ Visions—
 - Clairvoyant, i. 137, 139, 143; ii. 441.
 - Consolatory, ii. 26, 374.
 - Crystal, see Crystal-vision.
-- Smith, Helene, case of, ii. 142–3.
+- Smith, Hélène, case of, ii. 142–3.
 Vital Phenomena, scheme of, ii. 505–54.
 Vlavianos, Dr case reported by, i. 460; cited, i. 462, 464.
 Vivé, Louis, case of, i. 62–4, 193–4, 338–43, 482, 497.
