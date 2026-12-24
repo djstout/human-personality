@@ -34,7 +34,7 @@ or e-reader, or print it.
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the Contents, the section references, the notes and the index are links. |
-| [**PDF**](https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.pdf) | For a computer, or for printing: 1,998 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.pdf) | For a computer, or for printing: 1,999 pages at 6 × 9 inches, with every link working. |
 
 ### The original book
 
