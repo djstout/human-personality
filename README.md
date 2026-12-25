@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.epub"><b>Anamnesis Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.pdf"><b>Anamnesis Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.pdf"><b>Anamnesis Edition PDF</b></a> ·
+  <a href="https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.mobi"><b>Kindle MOBI</b></a><br>
   Original book (PDF): <a href="https://archive.org/download/humanpersonality01myeruoft/humanpersonality01myeruoft.pdf">Volume I</a> ·
   <a href="https://archive.org/download/humanpersonality02myeruoft/humanpersonality02myeruoft.pdf">Volume II</a> ·
   <a href="https://github.com/djstout/human-personality/releases">All releases</a>
@@ -35,6 +36,7 @@ or e-reader, or print it.
 |---|---|
 | [**EPUB**](https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the Contents, the section references, the notes and the index are links. |
 | [**PDF**](https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.pdf) | For a computer, or for printing: 1,999 pages at 6 × 9 inches, with every link working. |
+| [**MOBI**](https://github.com/djstout/human-personality/releases/latest/download/Human.Personality.and.Its.Survival.of.Bodily.Death.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
 
